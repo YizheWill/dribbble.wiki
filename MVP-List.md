@@ -1,4 +1,4 @@
-# This project will be a pixel perfect clone of the dribbble app. I will try to accomplish the following mvp checklists.
+###  This project will be a pixel perfect clone of the dribbble app. I will try to accomplish the following mvp checklists.
 ***
 1. User Auth ~1 day
 > 1. user authentication will be enforced on both frontend and backend. Frontend will make sure the input is valid, and backend will check the auth.
