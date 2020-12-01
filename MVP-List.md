@@ -5,6 +5,6 @@
 5. comments on the design works
 6. User Profile Page
 7. Likes and buckets
-8. Subscription?
-9. Search Artwork based on tags
+8. Search Artwork based on tags
+9. Subscription?
 10. ReadMe
