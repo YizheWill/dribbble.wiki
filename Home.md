@@ -12,4 +12,6 @@
 
 1. **[Dribbble core functions](https://github.com/YizheWill/dribbble/wiki/Introduction-of-Dribbble).**
 
-1. **[MVP List](https://github.com/YizheWill/dribbble/wiki/MVP-List).**
+2. **[MVP List](https://github.com/YizheWill/dribbble/wiki/MVP-List).**
+
+3. **[Database Schema](https://github.com/YizheWill/dribbble/wiki/Database-Schema).**
