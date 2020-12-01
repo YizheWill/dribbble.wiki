@@ -1,14 +1,3 @@
-# Welcome to my dribbble clone!
-
-***
-* [demo](https://www.google.com)
-
-****Dribbble is one of the most popular websites for graphic designers to share their artworks and looking for inspirations.****
-
-
-***
-![dribbble landing page](https://res.cloudinary.com/willwang/image/upload/v1606795087/Screen_Shot_2020-11-30_at_19.57.32_PM_bmwgkb.png)
-***
 
 ## **1. Artists can upload both pictures and videos.**
 ![upload page](https://res.cloudinary.com/willwang/image/upload/v1606795838/Screen_Shot_2020-11-30_at_8.09.32_PM_hprhpn.png)
