@@ -1,0 +1,15 @@
+# Welcome to my dribbble clone!
+
+***
+* [demo](https://www.google.com)
+
+****Dribbble is one of the most popular websites for graphic designers to share their artworks and looking for inspirations.****
+
+
+***
+![dribbble landing page](https://res.cloudinary.com/willwang/image/upload/v1606795087/Screen_Shot_2020-11-30_at_19.57.32_PM_bmwgkb.png)
+***
+
+1. **[Dribbble core functions](https://github.com/YizheWill/dribbble/wiki/Introduction-of-Dribbble).**
+
+1. **[MVP List](https://github.com/YizheWill/dribbble/wiki/MVP-List).**
