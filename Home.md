@@ -16,6 +16,8 @@
 
 3. **[Database Schema](https://github.com/YizheWill/dribbble/wiki/Database-Schema).**
 
+4. **[Sample State](https://github.com/YizheWill/dribbble/wiki/Sample-State).**
+
 4. **[Frontend Routes](https://github.com/YizheWill/dribbble/wiki/Frontend-Routes).**
 
 5. **[Backend Routes](https://github.com/YizheWill/dribbble/wiki/Backend-Routes).**
