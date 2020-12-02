@@ -1,4 +1,3 @@
-## schema table
 ![schema table](https://res.cloudinary.com/willwang/image/upload/v1606892671/Screen_Shot_2020-12-01_at_11.03.05_PM_xjdrut.png)
 
 ## snapshot of current database
