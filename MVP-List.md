@@ -19,10 +19,10 @@
 * profile page will show user's avatar and previously uploaded works.
 * profile page will give user option to edit profile and update work availability status.
 * user can upload/delete shots in his/her profile page.
-## 8. Will try to implement a subscription option ~0.5 days
+## BONUS 8. Will try to implement a subscription option ~0.5 days
 * Subscription will give user privileges like more exposure and upload multiple shots at one time.
 * Subscription will give user the auth to put a price tag on an artwork.
-## 9. A search page ~0.5 day
+## BONUS 9. A search page ~0.5 day
 * Search artwork based on keywords or tags.
 
 ***
