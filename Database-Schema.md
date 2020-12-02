@@ -4,7 +4,7 @@
 ## snapshot of current database
 ![Schema](https://res.cloudinary.com/willwang/image/upload/v1606888292/Group_ejo1ae.png)
 
-## current schema
+## current rails schema.db
 ```
   create_table "users", force: :cascade do |t|
     t.string "name", null: false
