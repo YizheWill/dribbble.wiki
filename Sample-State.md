@@ -69,7 +69,7 @@ const currentState = {
   },
   errors: {
     login: ['Incorrect username/password combination'],
-    chirpForm: ['Chirp body cannot be blank'],
+    shot: ['shot title cannot be blank', 'shot description cannot be blank'],
   },
   session: { currentUserId: 1 },
 };
