@@ -1,30 +1,30 @@
-* /
+* ```/```
 > * `<Home />`
-* /signin
+* ```/signin```
 > * `<SessionForm />`
-* /signup
+* ```/signup```
 > * `<NewUserForm />`
-* /shots/following/:tag_name
-* /shots/recent/:tag_name
-* /shots/popular/:tag_name
-* /shots/forsale/:tag_name
-* /users/:user_id/likes
-* /users/:user_id/shots
+* ```/shots/following/:tag_name```
+* ```/shots/recent/:tag_name```
+* ```/shots/popular/:tag_name```
+* ```/shots/forsale/:tag_name```
+* ```/users/:user_id/likes```
+* ```/users/:user_id/shots```
 > * `<Shots />`
-* /shots/:shot_id
+* ```/shots/:shot_id```
 > * `<Shot />`
-* /shots/new
+* ```/shots/new```
 > * `<NewShotForm />`
-* /users/:user_id
+* ```/users/:user_id```
 > * `<Profile />`
-* /users/:user_id/collections
+* ```/users/:user_id/collections```
 > * `<Collections />`
-* /users/:user_id/collections/:collection_id
-* /collections/:collection_id (maybe not necessarily nested?)
+* ```/users/:user_id/collections/:collection_id```
+* ```/collections/:collection_id (maybe not necessarily nested?)```
 > * `<Collection />`
-* /users/:user_id/about
+* ```/users/:user_id/about```
 > * `<UpdateProfile /> or <Profile /> depending on current_user.id === :user_id`
-* /subscription
+* ```/subscription```
 > * `<Subscription />`
-* /search
+* ```/search```
 > * `<Search />`
