@@ -1,4 +1,5 @@
-```const currentState = {
+```javascript
+const currentState = {
   entities: {
     users: {
       2: {
@@ -71,4 +72,5 @@
     shot: ['shot title cannot be blank', 'shot description cannot be blank'],
   },
   session: { currentUserId: 1 },
-};```
+};
+```
