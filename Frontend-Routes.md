@@ -16,7 +16,7 @@
 * ```/shots/new```
 > * `<NewShotForm />`
 * ```/users/:user_id```
-> * `<Profile />`
+> * `<UserHomePage />`
 * ```/users/:user_id/collections```
 > * `<Collections />`
 * ```/users/:user_id/collections/:collection_id```
