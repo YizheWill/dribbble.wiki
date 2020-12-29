@@ -7,7 +7,7 @@
 
 
 ***
-![dribbble landing page](https://res.cloudinary.com/willwang/image/upload/v1606795087/Screen_Shot_2020-11-30_at_19.57.32_PM_bmwgkb.png)
+![dribbble landing page](https://res.cloudinary.com/willwang/image/upload/v1609213872/Screen_Shot_2020-12-28_at_7.49.18_PM_suzwpw.png)
 ***
 
 1. **[Dribbble core functions](https://github.com/YizheWill/dribbble/wiki/Introduction-of-Dribbble).**
